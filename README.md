@@ -28,6 +28,6 @@ Each notebook contains the code, dependency-install cell, dataset path, and resu
 ## Add evidence and export
 
 1. Capture timestamped screenshots for each part. Include the VM identifier, execution timestamp, and representative results across the screenshots.
-2. Save the images beside the notebooks as `MAB-lab.png` and `DP-lab.png`. If you need more than one image for a part, use names such as `MAB-lab-01.png` and `DP-lab-01.png`.
+2. Crop the outer browser address bar before sharing or embedding a screenshot. Save the cropped copies under `prayogshala evidence/submission/<roll-number>/` as `Team90-MAB.png` and `Team90-DP.png`. For additional images, add a suffix such as `-01` before the file extension. Keep full-window originals outside the submission subfolder.
 3. Rerun the final code cell under **Prayogshala evidence** in each notebook to embed its screenshots, then save both notebooks with their outputs.
 4. Export each notebook to PDF from Jupyter. If the PDF option is unavailable, export to HTML, open it in a browser, and use **Print → Save as PDF**. Open both PDFs and check that the code, results, figures, and evidence are visible before uploading them.

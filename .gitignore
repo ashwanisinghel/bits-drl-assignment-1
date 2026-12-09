@@ -23,3 +23,7 @@ env/
 
 # Logs
 *.log
+
+# Only cropped Prayogshala evidence belongs in Git.
+/prayogshala evidence/*
+!/prayogshala evidence/submission/
