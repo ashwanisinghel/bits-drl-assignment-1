@@ -21,7 +21,7 @@ Each notebook contains the code, dependency-install cell, dataset path, and resu
    git lfs pull
    ~~~
 
-   If the VM lacks Git LFS, install it first or place the official CSVs in `dataset/` using their repository filenames.
+   If Git LFS is unavailable, clone with ordinary Git. The MAB notebook checks for the LFS pointer and downloads the 87 MB fraud CSV directly from GitHub when needed. If the VM cannot reach GitHub, place the official CSV at `dataset/fraudDataset.csv`.
 3. Open either notebook in the lab's Jupyter environment. Choose a Python kernel that allows package installs, then select **Restart Kernel and Run All**. Repeat for the other notebook.
 4. Check the execution timestamp and VM identifier at the top of each notebook. The code reads `PRAYOGSHALA_VM_ID` or `VM_ID` from the environment when available and labels the OS hostname when it uses that fallback. If the portal displays a separate identifier that the kernel does not have, set `PRAYOGSHALA_VM_ID` in the environment that launches Jupyter and rerun the notebooks.
 
